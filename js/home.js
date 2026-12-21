@@ -6,6 +6,7 @@
     action: "Shop collection",
     category: "all",
   },
+   
   {
     label: "The kurti edit",
     headline: "Everyday",
@@ -13,6 +14,7 @@
     action: "Shop kurtis",
     category: "kurtis",
   },
+   
   {
     label: "The veshti edit",
     headline: "A timeless",
@@ -20,6 +22,7 @@
     action: "Shop veshti sets",
     category: "veshti-shirt",
   },
+   
 ];
 function renderBanner(slide, index) {
   return `
@@ -77,5 +80,6 @@ function showHome() {
     currentSlide = (currentSlide + 1) % slides.length;
     showSlide(currentSlide);
   }, 6500);
+  
   setInterval(advanceTopSellers, 4200);
 }
