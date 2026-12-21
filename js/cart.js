@@ -8,10 +8,12 @@ function saveCart() {
   byId("count").textContent = cartIds.length;
 }
 
+
 function addToCart(productId) {
   cartIds.push(productId);
   saveCart();
   showCart();
+
 }
 
 function removeFromCart(index) {
