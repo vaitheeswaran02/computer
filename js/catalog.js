@@ -32,6 +32,7 @@ const products = [
     mrp: 5999,
     deliveryDays: 5,
   },
+  
   {
     id: 3,
     name: "Navy Veshti & Shirt",
@@ -40,6 +41,7 @@ const products = [
     mrp: 2299,
     deliveryDays: 3,
   },
+  
   {
     id: 4,
     name: "Rose Floral Kurti",
@@ -48,6 +50,7 @@ const products = [
     mrp: 1699,
     deliveryDays: 4,
   },
+  
   {
     id: 5,
     name: "Marigold Zari Saree",
