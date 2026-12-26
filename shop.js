@@ -12,6 +12,7 @@ function productCard(product) {
   const price = formatPrice(product.price);
   const link = enquiryLink(product.name + " at " + price);
   return `
+  
   <article>
     <a target="_blank" rel="noopener" href="${link}">
       <img src="${productImage(product.id)}" alt="">
